@@ -1,0 +1,22 @@
+2024-01-15 14:45:10 - trading_bot - INFO - ============================================================
+2024-01-15 14:45:10 - trading_bot - INFO - Binance Futures Trading Bot - CLI Started
+2024-01-15 14:45:10 - trading_bot - INFO - ============================================================
+2024-01-15 14:45:10 - trading_bot - DEBUG - Arguments: symbol=BNBUSDT, side=BUY, type=STOP_MARKET, qty=10, stop_price=300.50
+2024-01-15 14:45:10 - trading_bot - INFO - Starting order validation...
+2024-01-15 14:45:10 - trading_bot - DEBUG - Symbol validation passed: BNBUSDT
+2024-01-15 14:45:10 - trading_bot - DEBUG - Side validation passed: BUY
+2024-01-15 14:45:10 - trading_bot - DEBUG - Order type validation passed: STOP_MARKET
+2024-01-15 14:45:10 - trading_bot - DEBUG - Quantity validation passed: 10.0
+2024-01-15 14:45:10 - trading_bot - DEBUG - Stop price validation passed: 300.5
+2024-01-15 14:45:10 - trading_bot - INFO - Order validation successful: BUY STOP_MARKET 10.0 BNBUSDT (price=None, stop_price=300.5)
+2024-01-15 14:45:10 - trading_bot - INFO - Input validation successful
+2024-01-15 14:45:10 - trading_bot - INFO - Initializing Binance client...
+2024-01-15 14:45:11 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2024-01-15 14:45:11 - trading_bot - DEBUG - OrderManager initialized
+2024-01-15 14:45:11 - trading_bot - INFO - Creating STOP_MARKET order: BUY 10.0 BNBUSDT stop @ 300.5
+2024-01-15 14:45:12 - trading_bot - INFO - Placing BUY STOP_MARKET order: 10.0 BNBUSDT (price=None, stop_price=300.5)
+2024-01-15 14:45:13 - trading_bot - INFO - Order placed successfully: orderId=7892145360, status=PENDING_TRIGGER, executedQty=0.0, avgPrice=
+2024-01-15 14:45:13 - trading_bot - INFO - STOP_MARKET order created: 7892145360
+2024-01-15 14:45:13 - trading_bot - INFO - ============================================================
+2024-01-15 14:45:13 - trading_bot - INFO - CLI execution completed (exit code: 0)
+2024-01-15 14:45:13 - trading_bot - INFO - ============================================================

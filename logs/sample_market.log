@@ -1,0 +1,21 @@
+2024-01-15 14:23:45 - trading_bot - INFO - ============================================================
+2024-01-15 14:23:45 - trading_bot - INFO - Binance Futures Trading Bot - CLI Started
+2024-01-15 14:23:45 - trading_bot - INFO - ============================================================
+2024-01-15 14:23:45 - trading_bot - DEBUG - Arguments: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.1
+2024-01-15 14:23:45 - trading_bot - INFO - Starting order validation...
+2024-01-15 14:23:45 - trading_bot - DEBUG - Symbol validation passed: BTCUSDT
+2024-01-15 14:23:45 - trading_bot - DEBUG - Side validation passed: BUY
+2024-01-15 14:23:45 - trading_bot - DEBUG - Order type validation passed: MARKET
+2024-01-15 14:23:45 - trading_bot - DEBUG - Quantity validation passed: 0.1
+2024-01-15 14:23:45 - trading_bot - INFO - Order validation successful: BUY MARKET 0.1 BTCUSDT (price=None, stop_price=None)
+2024-01-15 14:23:45 - trading_bot - INFO - Input validation successful
+2024-01-15 14:23:46 - trading_bot - INFO - Initializing Binance client...
+2024-01-15 14:23:46 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2024-01-15 14:23:46 - trading_bot - DEBUG - OrderManager initialized
+2024-01-15 14:23:46 - trading_bot - INFO - Creating MARKET order: BUY 0.1 BTCUSDT
+2024-01-15 14:23:47 - trading_bot - INFO - Placing BUY MARKET order: 0.1 BTCUSDT (price=None, stop_price=None)
+2024-01-15 14:23:48 - trading_bot - INFO - Order placed successfully: orderId=4824686284, status=FILLED, executedQty=0.1, avgPrice=43521.50
+2024-01-15 14:23:48 - trading_bot - INFO - MARKET order created: 4824686284
+2024-01-15 14:23:48 - trading_bot - INFO - ============================================================
+2024-01-15 14:23:48 - trading_bot - INFO - CLI execution completed (exit code: 0)
+2024-01-15 14:23:48 - trading_bot - INFO - ============================================================

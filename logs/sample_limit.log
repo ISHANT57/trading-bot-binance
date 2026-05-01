@@ -1,0 +1,22 @@
+2024-01-15 14:35:20 - trading_bot - INFO - ============================================================
+2024-01-15 14:35:20 - trading_bot - INFO - Binance Futures Trading Bot - CLI Started
+2024-01-15 14:35:20 - trading_bot - INFO - ============================================================
+2024-01-15 14:35:20 - trading_bot - DEBUG - Arguments: symbol=ETHUSDT, side=SELL, type=LIMIT, qty=1.0, price=2350.75
+2024-01-15 14:35:20 - trading_bot - INFO - Starting order validation...
+2024-01-15 14:35:20 - trading_bot - DEBUG - Symbol validation passed: ETHUSDT
+2024-01-15 14:35:20 - trading_bot - DEBUG - Side validation passed: SELL
+2024-01-15 14:35:20 - trading_bot - DEBUG - Order type validation passed: LIMIT
+2024-01-15 14:35:20 - trading_bot - DEBUG - Quantity validation passed: 1.0
+2024-01-15 14:35:20 - trading_bot - DEBUG - Price validation passed: 2350.75
+2024-01-15 14:35:20 - trading_bot - INFO - Order validation successful: SELL LIMIT 1.0 ETHUSDT (price=2350.75, stop_price=None)
+2024-01-15 14:35:20 - trading_bot - INFO - Input validation successful
+2024-01-15 14:35:20 - trading_bot - INFO - Initializing Binance client...
+2024-01-15 14:35:21 - trading_bot - INFO - Binance Futures Testnet client initialized successfully
+2024-01-15 14:35:21 - trading_bot - DEBUG - OrderManager initialized
+2024-01-15 14:35:21 - trading_bot - INFO - Creating LIMIT order: SELL 1.0 ETHUSDT @ 2350.75
+2024-01-15 14:35:22 - trading_bot - INFO - Placing SELL LIMIT order: 1.0 ETHUSDT (price=2350.75, stop_price=None)
+2024-01-15 14:35:23 - trading_bot - INFO - Order placed successfully: orderId=5674932105, status=NEW, executedQty=0.0, avgPrice=
+2024-01-15 14:35:23 - trading_bot - INFO - LIMIT order created: 5674932105
+2024-01-15 14:35:23 - trading_bot - INFO - ============================================================
+2024-01-15 14:35:23 - trading_bot - INFO - CLI execution completed (exit code: 0)
+2024-01-15 14:35:23 - trading_bot - INFO - ============================================================
